@@ -1,0 +1,22 @@
+body { font-family: Arial; 
+  background: #f6f8fa; }
+.container { width: 300px;
+  margin: 40px auto; 
+  background: #fff;
+  border-radius:8px; 
+  box-shadow:0 2px 8px #bbb; 
+  padding: 20px; }
+
+h2 { text-align: center; }
+label { display: inline-block; 
+  width: 80px; }
+input { width: 120px; 
+  margin-bottom: 8px; }
+button { width: 100%; 
+  margin: 12px 0; 
+  background: #2596be; color: #fff; 
+  border: none; padding: 8px; 
+  border-radius: 4px;}
+input[readonly] 
+{ background: #e4eefe; 
+  font-weight: bold; }
